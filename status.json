@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-11T21:50:20Z",
+  "updated_at": "2026-12-11T21:51:38Z",
   "tunnels": {
     "bore": {
       "url": "",
       "healthy": false,
-      "last_check": "2026-12-11T21:50:20Z"
+      "last_check": "2026-12-11T21:51:38Z"
     },
     "lhr": {
       "url": "",
       "healthy": false,
-      "last_check": "2026-12-11T21:50:20Z"
+      "last_check": "2026-12-11T21:51:38Z"
     }
   },
   "server": {
